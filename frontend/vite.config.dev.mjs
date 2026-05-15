@@ -9,7 +9,6 @@ const __dirname = fileURLToPath(new URL(".", import.meta.url));
 
 export default defineConfig({
   root: __dirname,
-  cacheDir: "/tmp/vite-cache-tc",
   plugins: [react(), tailwindcss(), tsconfigPaths()],
   resolve: {
     alias: { "@": path.resolve(__dirname, "src") },
