@@ -21,7 +21,7 @@ export default defineConfig({
     strictPort: false,
     proxy: {
       "/api": {
-        target: "http://localhost:8000",
+        target: "https://brushbackend-1.onrender.com",
         changeOrigin: true,
       },
     },
